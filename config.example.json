@@ -1,0 +1,12 @@
+{
+  "api_key": "COLLE_TA_CLE_API_ICI",
+  "api_secret": "COLLE_TON_SECRET_ICI",
+  "testnet": true,
+
+  "notifications": {
+    "enabled": true,
+    "gmail_address": "ton.adresse@gmail.com",
+    "gmail_app_password": "xxxx xxxx xxxx xxxx",
+    "recipient": "ton.adresse@gmail.com"
+  }
+}
